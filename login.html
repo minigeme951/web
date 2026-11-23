@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Учебный проект</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.1/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-B/GM4XqrwHnWXNOWMbloTmrYXZg10cakYGmpfsR/bbzQ6JAJI4ihuyADKLnBgrCe" crossorigin="anonymous">
+  <script type="module" src="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.1/dist/js/bootstrap.bundle.min.js" integrity="sha384-1a/pXj49ZQ1aHEmrJ+gMw1otqoVsYwlEnlD8mIfY2TV03r20Y0CN7uqx1tQogjPL" crossorigin="anonymous"></script>
+</head>
+<body>
+  <header class="app-header">
+    <div class="app-header__logo">Учебный проект</div>
+    <div style="background-color: #481313;">
+    <nav class="app-nav"></nav>
+  </header>
+
+  <main class="app-main">
+    <div class="d-flex justify-content-center align-items-center bg-light" data-bs-theme="light">
+      <div class="card border-0 shadow-sm" style="max-width: 400px; width: 100%;">
+        <div class="card-body p-4 p-md-5">
+
+          <h1 class="h3 mb-4 text-center text-dark">Вход</h1>
+
+          <form class="login-form" action="#" method="post">
+
+            <div class="mb-3">
+              <label for="login-username" class="form-label text-secondary">Логин</label>
+              <!-- Добавлен color-scheme-light для принудительной светлой отрисовки поля -->
+              <input
+                      id="login-username"
+                      type="text"
+                      class="form-control color-scheme-light"
+                      placeholder="Введите логин"
+                      required>
+            </div>
+
+            <div class="mb-3">
+              <label for="password" class="form-label text-secondary">Пароль</label>
+              <input
+                      id="password"
+                      type="password"
+                      class="form-control color-scheme-light"
+                      placeholder="Введите пароль"
+                      required>
+            </div>
+
+            <div class="form-check mb-4">
+              <input
+                      type="checkbox"
+                      id="login-remember-me"
+                      class="form-check-input color-scheme-light">
+              <label for="login-remember-me" class="form-check-label text-secondary">
+                Запомнить меня
+              </label>
+            </div>
+
+            <button type="submit" class="btn btn-primary w-100 py-2">Войти</button>
+
+          </form>
+
+        </div>
+      </div>
+    </div>
+
+  </main>
+
+  <footer class="app-footer">
+    <p>&copy; 2026 «Учебный проект»</p>
+  </footer>
+
+  <script src="js/app.js"></script>
+</body>
+</html>
